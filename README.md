@@ -20,6 +20,3 @@
   <li>🧠 Currently focused on Flutter Backend API development</li>
   <li>🦾 Open to collaborations on creative tech projects</li>
 </ul>
-
-![favjiw's GitHub Stats](https://github-readme-stats.vercel.app/api?username=favjiw&show_icons=true&theme=github_dark&rank_icon=github&hide_title=true)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=favjiw&layout=compact)
